@@ -1,16 +1,16 @@
-## Hi there 👋
+### Academic Background
+- *Medicine & Bioengineering* — Universidad de Buenos Aires (UBA)
+- *Informatics Engineering* — Universidad Nacional de Trujillo (UNT)
 
-<!--
-**ArnoldNeurocientifico/ArnoldNeurocientifico** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Clinical & Research Vision
+Aspiring *Neurosurgeon* integrating clinical neurosurgery with advanced engineering and computational modeling.
 
-Here are some ideas to get you started:
+### Core Research Areas
+- *Neurotechnology & Hardware:* Neuroengineering and Brain-Computer Interfaces (BCI)
+- *Regenerative Medicine:* Tissue Engineering and Biomaterials
+- *Data & Modeling:* Computational Neuroscience and Bioinformatics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Stack & Tools
+- *Languages:* Python, C/C++
+- *Environments:* JupyterLab, PyCharm, CLion
+-
